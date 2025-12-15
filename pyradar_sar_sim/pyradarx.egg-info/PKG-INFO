@@ -1,0 +1,9 @@
+Metadata-Version: 2.4
+Name: pyradarx
+Version: 0.1.0
+Summary: Practical radar + SAR simulation toolkit
+Requires-Python: >=3.10
+Requires-Dist: numpy
+Requires-Dist: scipy
+Requires-Dist: matplotlib
+Requires-Dist: trimesh
